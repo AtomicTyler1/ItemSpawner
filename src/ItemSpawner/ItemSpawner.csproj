@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>com.atomic.itemspawner</AssemblyName>
+    <AssemblyTitle>ItemSpawner</AssemblyTitle>
+    <Version>0.1.1</Version>
+  </PropertyGroup>
+
+  <!-- Mod files to copy to the relative BepInEx directory after build -->
+  <ItemGroup>
+    <DeployModFiles Include="$(TargetPath)" BepInExDir="plugins/" />
+  </ItemGroup>
+</Project>
